@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0a0a0a, #000);
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #00ffc8;
+  text-shadow: 0 0 8px #00ffc8;
+}
+
+.subtitle {
+  color: #a0a0a0;
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.btn {
+  background: #00ffc8;
+  color: #000;
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background: #00bfa5;
+  transform: scale(1.05);
+}
+
+.quiz {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.2);
+}
+
+#options-container {
+  margin-top: 20px;
+}
+
+.option-btn {
+  display: block;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: 2px solid transparent;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 8px 0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option-btn:hover {
+  border-color: #00ffc8;
+}
+
+.option-btn.correct {
+  background-color: #00ffc8;
+  color: #000;
+}
+
+.option-btn.wrong {
+  background-color: #ff3b3b;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: #888;
+  text-align: center;
+}
